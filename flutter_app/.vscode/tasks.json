@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "run-flutter-web",
+			"type": "shell",
+			"command": "/home/gaurav/flutter/bin/flutter",
+			"args": [
+				"run",
+				"-d",
+				"web-server",
+				"--web-port",
+				"8080",
+				"--web-hostname",
+				"0.0.0.0"
+			],
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}
