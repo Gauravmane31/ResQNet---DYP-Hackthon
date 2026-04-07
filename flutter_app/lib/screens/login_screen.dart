@@ -41,8 +41,22 @@ class _LoginScreenState extends State<LoginScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    const Icon(Icons.network_ping_rounded, size: 42, color: Color(0xFF8FD3FF)),
-                    const SizedBox(height: 8),
+                    Center(
+                      child: Container(
+                        padding: const EdgeInsets.all(12),
+                        decoration: BoxDecoration(
+                          color: const Color(0xFF08111D),
+                          borderRadius: BorderRadius.circular(22),
+                          border: Border.all(color: const Color(0xFF38567A)),
+                        ),
+                        child: Image.asset(
+                          'assets/images/logo.png',
+                          width: 180,
+                          fit: BoxFit.contain,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: 14),
                     Text(
                       _isLogin ? 'Welcome Back' : 'Create Field Profile',
                       textAlign: TextAlign.center,

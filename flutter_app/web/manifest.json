@@ -1,11 +1,11 @@
 {
-    "name": "rescuelink",
-    "short_name": "rescuelink",
+    "name": "ResQNet",
+    "short_name": "ResQNet",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "ResQNet - Disaster communication mesh network.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
